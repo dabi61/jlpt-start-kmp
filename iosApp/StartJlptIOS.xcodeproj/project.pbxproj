@@ -1,0 +1,389 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		16C578B1881B15F938729D3C /* Manrope-VariableFont_wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2C0F0E7523625F743B351F73 /* Manrope-VariableFont_wght.ttf */; };
+		55C74661B529988231578F3B /* Sora-VariableFont_wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B53568A8115C671603D75859 /* Sora-VariableFont_wght.ttf */; };
+		853B7880F9EA52FA3D8611E8 /* OFL_Sora.txt in Resources */ = {isa = PBXBuildFile; fileRef = 1BA673511C788D30268620E3 /* OFL_Sora.txt */; };
+		C18D0B4478D7C88D262FF4CF /* StartJlptIOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F39D2B56C6F646BBB1DC52E7 /* StartJlptIOSApp.swift */; };
+		E46A9CBDD13BE4842FBE2777 /* OFL_Manrope.txt in Resources */ = {isa = PBXBuildFile; fileRef = BC6F83763A87F38BA2C26E7C /* OFL_Manrope.txt */; };
+		EAB058C644C170C37285EFC2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C25CA04B1B831B61F8C7F29 /* ContentView.swift */; };
+		EBF7B74B08B4F693FF95F1AF /* SharedApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 17FECBD70C0D4D2255369B22 /* SharedApp.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0C25CA04B1B831B61F8C7F29 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		17FECBD70C0D4D2255369B22 /* SharedApp.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SharedApp.framework; path = Frameworks/SharedApp.framework; sourceTree = "<group>"; };
+		1BA673511C788D30268620E3 /* OFL_Sora.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = OFL_Sora.txt; sourceTree = "<group>"; };
+		1FF61A0CC961E4662882B20E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2C0F0E7523625F743B351F73 /* Manrope-VariableFont_wght.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-VariableFont_wght.ttf"; sourceTree = "<group>"; };
+		5575502085588DF0D2015A1A /* StartJlptIOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StartJlptIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B53568A8115C671603D75859 /* Sora-VariableFont_wght.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Sora-VariableFont_wght.ttf"; sourceTree = "<group>"; };
+		BC6F83763A87F38BA2C26E7C /* OFL_Manrope.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = OFL_Manrope.txt; sourceTree = "<group>"; };
+		F39D2B56C6F646BBB1DC52E7 /* StartJlptIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartJlptIOSApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8781E0D0D18487615F57CAC7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBF7B74B08B4F693FF95F1AF /* SharedApp.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		699256BB2C61E177695372F7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				17FECBD70C0D4D2255369B22 /* SharedApp.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		788DAD48E951C0B65A24390D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2C0F0E7523625F743B351F73 /* Manrope-VariableFont_wght.ttf */,
+				BC6F83763A87F38BA2C26E7C /* OFL_Manrope.txt */,
+				1BA673511C788D30268620E3 /* OFL_Sora.txt */,
+				B53568A8115C671603D75859 /* Sora-VariableFont_wght.ttf */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		899E67B48AB6359D4D734D42 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0C25CA04B1B831B61F8C7F29 /* ContentView.swift */,
+				1FF61A0CC961E4662882B20E /* Info.plist */,
+				F39D2B56C6F646BBB1DC52E7 /* StartJlptIOSApp.swift */,
+				788DAD48E951C0B65A24390D /* Resources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E35CFB5F711707BA7C3FF0A5 = {
+			isa = PBXGroup;
+			children = (
+				899E67B48AB6359D4D734D42 /* App */,
+				699256BB2C61E177695372F7 /* Frameworks */,
+				FC7BE0D09E46A6736421D08B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FC7BE0D09E46A6736421D08B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5575502085588DF0D2015A1A /* StartJlptIOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6AC769DC9A9245BFF105E9D0 /* StartJlptIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E826FA4F4AEA3D08A652A820 /* Build configuration list for PBXNativeTarget "StartJlptIOS" */;
+			buildPhases = (
+				C64310C0F1ECFF7FE49A124D /* Sync Shared Framework */,
+				2910D093150624B6F34E0AE0 /* Sources */,
+				B5E98B21AD4EB9FAD50A1F26 /* Resources */,
+				8781E0D0D18487615F57CAC7 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StartJlptIOS;
+			packageProductDependencies = (
+			);
+			productName = StartJlptIOS;
+			productReference = 5575502085588DF0D2015A1A /* StartJlptIOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CBCD9CC64C4E8330E14222EA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					6AC769DC9A9245BFF105E9D0 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = EDA1362C92867DA293B7401A /* Build configuration list for PBXProject "StartJlptIOS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E35CFB5F711707BA7C3FF0A5;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6AC769DC9A9245BFF105E9D0 /* StartJlptIOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B5E98B21AD4EB9FAD50A1F26 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				16C578B1881B15F938729D3C /* Manrope-VariableFont_wght.ttf in Resources */,
+				E46A9CBDD13BE4842FBE2777 /* OFL_Manrope.txt in Resources */,
+				853B7880F9EA52FA3D8611E8 /* OFL_Sora.txt in Resources */,
+				55C74661B529988231578F3B /* Sora-VariableFont_wght.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		C64310C0F1ECFF7FE49A124D /* Sync Shared Framework */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Sync Shared Framework";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "#!/bin/bash\nset -euo pipefail\n\nROOT_DIR=\"$(cd \"$SRCROOT/..\" && pwd)\"\nFRAMEWORK_NAME=\"SharedApp.framework\"\nOUTPUT_DIR=\"$SRCROOT/Frameworks\"\n\nif [[ \"${CONFIGURATION:-Debug}\" == \"Release\" ]]; then\n  BUILD_TYPE=\"Release\"\nelse\n  BUILD_TYPE=\"Debug\"\nfi\nBUILD_TYPE_LOWER=\"$(echo \"$BUILD_TYPE\" | tr '[:upper:]' '[:lower:]')\"\n\nif [[ \"${PLATFORM_NAME:-iphonesimulator}\" == \"iphoneos\" ]]; then\n  TARGET=\"iosArm64\"\n  TASK=\":shared:app:link${BUILD_TYPE}FrameworkIosArm64\"\nelif [[ \"${NATIVE_ARCH_64_BIT:-arm64}\" == \"x86_64\" ]]; then\n  TARGET=\"iosX64\"\n  TASK=\":shared:app:link${BUILD_TYPE}FrameworkIosX64\"\nelse\n  TARGET=\"iosSimulatorArm64\"\n  TASK=\":shared:app:link${BUILD_TYPE}FrameworkIosSimulatorArm64\"\nfi\n\n\"$ROOT_DIR/gradlew\" -p \"$ROOT_DIR\" \"$TASK\"\n\nSOURCE_PATH=\"$ROOT_DIR/shared/app/build/bin/$TARGET/${BUILD_TYPE_LOWER}Framework/$FRAMEWORK_NAME\"\nif [[ ! -d \"$SOURCE_PATH\" ]]; then\n  echo \"Expected framework not found: $SOURCE_PATH\"\n  exit 1\nfi\n\nmkdir -p \"$OUTPUT_DIR\"\nrm -rf \"$OUTPUT_DIR/$FRAMEWORK_NAME\"\ncp -R \"$SOURCE_PATH\" \"$OUTPUT_DIR/\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2910D093150624B6F34E0AE0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EAB058C644C170C37285EFC2 /* ContentView.swift in Sources */,
+				C18D0B4478D7C88D262FF4CF /* StartJlptIOSApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		030FDB597E685C4FD13766CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = VQ6KCM4AYQ;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Frameworks",
+					"\"Frameworks\"",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = codes.jlpt.start.ios;
+				PRODUCT_NAME = StartJlptIOS;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6B6C0B8B0BCBF293C2213EB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.1;
+			};
+			name = Release;
+		};
+		77A21D35856CDDC528D1EF25 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = VQ6KCM4AYQ;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Frameworks",
+					"\"Frameworks\"",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = codes.jlpt.start.ios;
+				PRODUCT_NAME = StartJlptIOS;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BCACDDBBAC2D7B51D4C0DC80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E826FA4F4AEA3D08A652A820 /* Build configuration list for PBXNativeTarget "StartJlptIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				030FDB597E685C4FD13766CF /* Debug */,
+				77A21D35856CDDC528D1EF25 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EDA1362C92867DA293B7401A /* Build configuration list for PBXProject "StartJlptIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCACDDBBAC2D7B51D4C0DC80 /* Debug */,
+				6B6C0B8B0BCBF293C2213EB6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CBCD9CC64C4E8330E14222EA /* Project object */;
+}

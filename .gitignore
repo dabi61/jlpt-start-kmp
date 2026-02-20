@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+.idea/
+*.iml
+
+# Local machine config
+local.properties
+*.keystore
+
+# Gradle / Kotlin artifacts
+.gradle/
+build/
+**/build/
+out/
+
+# Android artifacts
+androidApp/captures/
+androidApp/.cxx/
+
+# iOS / Xcode generated artifacts
+iosApp/Frameworks/
+DerivedData/
+*.xcuserstate
+iosApp/*.xcodeproj/project.xcworkspace/xcuserdata/
+iosApp/*.xcodeproj/xcuserdata/
+iosApp/*.xcworkspace/xcuserdata/

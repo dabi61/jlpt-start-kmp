@@ -1,0 +1,58 @@
+name: Mobile CI
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: macos-13
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: gradle
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
+      - name: Run shared full test matrix
+        run: ./gradlew :shared:test
+
+      - name: Run Android lint
+        run: ./gradlew :androidApp:lint
+
+      - name: Build Android debug APK
+        run: ./gradlew :androidApp:assembleDebug
+
+      - name: Build iOS shared framework (iosX64)
+        run: ./gradlew :shared:app:linkDebugFrameworkIosX64
+
+      - name: Build iOS host app (simulator)
+        run: |
+          SIM_ID="$(xcrun simctl list devices available | grep -m1 'iPhone' | sed -E 's/.*\(([0-9A-F-]+)\).*/\1/')"
+          if [ -z "$SIM_ID" ]; then
+            echo "No available iPhone simulator found."
+            exit 1
+          fi
+          echo "Using iOS simulator: $SIM_ID"
+          xcodebuild \
+            -project iosApp/StartJlptIOS.xcodeproj \
+            -scheme StartJlptIOS \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination "id=$SIM_ID" \
+            build

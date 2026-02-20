@@ -1,0 +1,43 @@
+name: StartJlptIOS
+options:
+  minimumXcodeGenVersion: 2.44.1
+configs:
+  Debug: debug
+  Release: release
+settings:
+  base:
+    SWIFT_VERSION: 5.10
+    IPHONEOS_DEPLOYMENT_TARGET: 15.0
+targets:
+  StartJlptIOS:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: App
+    preBuildScripts:
+      - name: Sync Shared Framework
+        path: scripts/sync_shared_framework.sh
+        basedOnDependencyAnalysis: false
+    dependencies:
+      - framework: Frameworks/SharedApp.framework
+        embed: false
+        codeSign: false
+    settings:
+      base:
+        PRODUCT_NAME: StartJlptIOS
+        PRODUCT_BUNDLE_IDENTIFIER: codes.jlpt.start.ios
+        INFOPLIST_FILE: App/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1,2"
+        FRAMEWORK_SEARCH_PATHS:
+          - $(inherited)
+          - $(SRCROOT)/Frameworks
+schemes:
+  StartJlptIOS:
+    build:
+      targets:
+        StartJlptIOS: all
+    run:
+      config: Debug
